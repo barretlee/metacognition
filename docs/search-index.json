@@ -1,5 +1,47 @@
 [
   {
+    "slug": "2026-12-16",
+    "slug_en": "steiner-ratio-ring-laser-lock-in-oligarch-giffen",
+    "date": "2026-12-16",
+    "dateDisplay": "2026年12月16日",
+    "title": "你每天上班路上多绕的那 13% 是别人替你决定的——连三条直线和一个三角函数的价，没人会算；陀螺仪里最怕的不是误差而是『被锁住』，于是人给它加一个它看不懂的抖动；一个房东愿意多收点税，恰恰因为他跑不了；还有那个『越穷吃得越多』的经济学幽灵，其实从来没有被数据抓到过",
+    "title_en": "The 13% Detour on Your Commute Is Someone Else's Solved Problem — Why the Steiner Ratio Is the Upper Bound Nobody Computes",
+    "tags": [
+      "Steiner树",
+      "最小生成树",
+      "吉尔伯特-波拉克猜想",
+      "组合优化",
+      "环形激光陀螺",
+      "Sagnac",
+      "锁模",
+      "抖动",
+      "奥尔森",
+      "坐寇",
+      "既得利益",
+      "吉芬商品",
+      "爱尔兰饥荒",
+      "Read"
+    ],
+    "tags_en": [
+      "Steiner Tree",
+      "Minimum Spanning Tree",
+      "Gilbert-Pollak Conjecture",
+      "Combinatorial Optimization",
+      "Ring Laser Gyroscope",
+      "Sagnac Effect",
+      "Lock-in",
+      "Dither",
+      "Mancur Olson",
+      "Stationary Bandit",
+      "Encompassing Interest",
+      "Giffen Good",
+      "Irish Famine",
+      "Giffen"
+    ],
+    "excerpt": "这一期四个故事，都在讲同一个东西：**你被一个你没看见的「解」包围着。**",
+    "excerpt_en": ""
+  },
+  {
     "slug": "2026-12-15",
     "slug_en": "energy-constraint-threshold-and-two-metre-alley",
     "date": "2026-12-15",
